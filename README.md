@@ -388,7 +388,7 @@ Submit more: handle, verbatim quote ≤280 chars, tweet URL, engagement numbers.
 
 Not sorted by industry. Sorted by **visual character** — because that's how designers actually pick. Each family links to (1) a working `DESIGN.md` in `/design-md/<family>/`, (2) canonical external references, (3) a one-line swatch + type spec so you can eyeball fit before cloning.
 
-**Shipped samples in this repo:** [warm/claude.md](design-md/warm/claude.md) · [warm/mercury.md](design-md/warm/mercury.md) · [terminal/ollama.md](design-md/terminal/ollama.md) · [terminal/warp.md](design-md/terminal/warp.md) · [terminal/opencode.md](design-md/terminal/opencode.md) · [editorial/linear.md](design-md/editorial/linear.md) · [editorial/vercel.md](design-md/editorial/vercel.md) · [data-dense/clickhouse.md](design-md/data-dense/clickhouse.md) · [data-dense/posthog.md](design-md/data-dense/posthog.md) · [data-dense/datadog.md](design-md/data-dense/datadog.md) · [data-dense/mongodb.md](design-md/data-dense/mongodb.md) · [cinematic/runway.md](design-md/cinematic/runway.md) · [cinematic/tavus.md](design-md/cinematic/tavus.md) · [cinematic/cohere.md](design-md/cinematic/cohere.md) · [cinematic/nvidia.md](design-md/cinematic/nvidia.md) · [cinematic/minimax.md](design-md/cinematic/minimax.md) · [cinematic/bmw.md](design-md/cinematic/bmw.md) · [cinematic/ferrari.md](design-md/cinematic/ferrari.md) · [cinematic/lamborghini.md](design-md/cinematic/lamborghini.md) · [cinematic/renault.md](design-md/cinematic/renault.md) · [playful/figma.md](design-md/playful/figma.md) · [playful/canva.md](design-md/playful/canva.md) · [playful/toss.md](design-md/playful/toss.md) · [glass/arc.md](design-md/glass/arc.md) · [glass/apple.md](design-md/glass/apple.md) · [brutalist/the-verge.md](design-md/brutalist/the-verge.md) · [indie/granola.md](design-md/indie/granola.md) · [remix/linear-x-claude.md](design-md/remix/linear-x-claude.md) · [remix/warp-x-sentry.md](design-md/remix/warp-x-sentry.md) · [remix/stripe-x-a24.md](design-md/remix/stripe-x-a24.md) · [remix/vercel-x-pitchfork.md](design-md/remix/vercel-x-pitchfork.md) · [remix/granola-x-criterion.md](design-md/remix/granola-x-criterion.md) · [remix/ollama-x-elevenlabs.md](design-md/remix/ollama-x-elevenlabs.md) · [remix/notion-x-duolingo.md](design-md/remix/notion-x-duolingo.md) · [remix/mercury-x-linear.md](design-md/remix/mercury-x-linear.md)
+**Shipped samples in this repo:** [warm/claude.md](design-md/warm/claude.md) · [warm/mercury.md](design-md/warm/mercury.md) · [terminal/ollama.md](design-md/terminal/ollama.md) · [terminal/warp.md](design-md/terminal/warp.md) · [terminal/opencode.md](design-md/terminal/opencode.md) · [editorial/linear.md](design-md/editorial/linear.md) · [editorial/vercel.md](design-md/editorial/vercel.md) · [data-dense/clickhouse.md](design-md/data-dense/clickhouse.md) · [data-dense/posthog.md](design-md/data-dense/posthog.md) · [data-dense/datadog.md](design-md/data-dense/datadog.md) · [data-dense/mongodb.md](design-md/data-dense/mongodb.md) · [cinematic/runway.md](design-md/cinematic/runway.md) · [cinematic/tavus.md](design-md/cinematic/tavus.md) · [cinematic/cohere.md](design-md/cinematic/cohere.md) · [cinematic/nvidia.md](design-md/cinematic/nvidia.md) · [cinematic/minimax.md](design-md/cinematic/minimax.md) · [cinematic/bmw.md](design-md/cinematic/bmw.md) · [cinematic/ferrari.md](design-md/cinematic/ferrari.md) · [cinematic/lamborghini.md](design-md/cinematic/lamborghini.md) · [cinematic/renault.md](design-md/cinematic/renault.md) · [playful/figma.md](design-md/playful/figma.md) · [playful/canva.md](design-md/playful/canva.md) · [playful/toss.md](design-md/playful/toss.md) · [glass/arc.md](design-md/glass/arc.md) · [glass/apple.md](design-md/glass/apple.md) · [brutalist/the-verge.md](design-md/brutalist/the-verge.md) · [indie/granola.md](design-md/indie/granola.md) · **[mobile/spotify.md](design-md/mobile/spotify.md) · [mobile/revolut.md](design-md/mobile/revolut.md) · [mobile/robinhood.md](design-md/mobile/robinhood.md) · [mobile/notion.md](design-md/mobile/notion.md)** · [remix/linear-x-claude.md](design-md/remix/linear-x-claude.md) · [remix/warp-x-sentry.md](design-md/remix/warp-x-sentry.md) · [remix/stripe-x-a24.md](design-md/remix/stripe-x-a24.md) · [remix/vercel-x-pitchfork.md](design-md/remix/vercel-x-pitchfork.md) · [remix/granola-x-criterion.md](design-md/remix/granola-x-criterion.md) · [remix/ollama-x-elevenlabs.md](design-md/remix/ollama-x-elevenlabs.md) · [remix/notion-x-duolingo.md](design-md/remix/notion-x-duolingo.md) · [remix/mercury-x-linear.md](design-md/remix/mercury-x-linear.md)
 
 ### 1. Editorial Minimalism
 
@@ -488,7 +488,25 @@ Hard edges, deliberate-ugly type mixing, oversized numerals, saturated single hu
 | The Verge | `#ff6600 / #000 / #fff` | Polysans + editorial serif | [theverge.com](https://theverge.com) |
 | Pitchfork | `#fff / #000 / #ff5d1f` | Editorial serif | [pitchfork.com](https://pitchfork.com) |
 
-### 9. Cult / Indie Picks (non-Fortune-500)
+### 9. Mobile Native
+
+Bottom-tab navigation, thumb-zone layout, gesture-first interactions, platform-specific conventions (iOS safe-area, Android edge-to-edge). Each DESIGN.md includes a full platform adaptation guide and a ready-to-paste Claude Design prompt for individual screens.
+
+| Brand | Swatch | Platform DNA | External reference |
+|---|---|---|---|
+| Spotify | `#000 / #1db954 / Circular` | Dark canvas, album-art dominant, spring physics | [spotify.com](https://spotify.com) |
+| Revolut | `#fff / #0668f8 / Inter tabular` | Neo-banking, 3D card tilt, animated balance counter | [revolut.com](https://revolut.com) |
+| Robinhood | `#fff / #00c805 / Inter 800` | Brokerage, scrubable charts, financial color rules | [robinhood.com](https://robinhood.com) |
+| Notion | `#fff / #2382e2 / Inter` | Block editor, gesture-first, zero chrome | [notion.so](https://notion.so) |
+| Toss | `#fff / #3182f6 / Toss Product Sans` | Korean super-app, HIG + Material hybrid | [toss.im](https://toss.im) |
+| Cash App | `#00c244 / #000 / Inter 700` | P2P payments, full-screen transitions | [cash.app](https://cash.app) |
+| Superhuman | `#fff / #0077ff / custom` | Premium email, keyboard-first, native feel | [superhuman.com](https://superhuman.com) |
+
+**Shipped in this repo:** [mobile/spotify.md](design-md/mobile/spotify.md) · [mobile/revolut.md](design-md/mobile/revolut.md) · [mobile/robinhood.md](design-md/mobile/robinhood.md) · [mobile/notion.md](design-md/mobile/notion.md)
+
+> **New to mobile DESIGN.md?** Start with `recipes/mobile-app-from-brief.md` for the end-to-end Expo flow, or `prompts/mobile-native-system.md` to generate a complete token + component system from any DESIGN.md.
+
+### 10. Cult / Indie Picks (non-Fortune-500)
 
 Brands VoltAgent's catalog does NOT cover — indie SaaS, cult tools, magazines, museums, game studios. Maintainer bias: these are the ones worth cloning.
 
@@ -801,6 +819,8 @@ End-to-end flows in `/recipes/<name>.md`.
 15. [**Tweaks panel — no-regen iteration**](recipes/tweaks-panel-sidebar.md) — reorder sections and swap variants without burning chat tokens; Austin Lau's sidebar workflow
 16. [**Comment-paste workaround**](recipes/comment-paste-workaround.md) — paste the would-be chat prompt as an inline comment; the MacStories "95%" pattern
 17. [**Speaker notes from a pitch deck**](recipes/speaker-notes-pitch-deck.md) — extract delivery-ready notes from a generated deck; pairs with `pitch-deck-from-readme`
+18. [**Mobile app from brief**](recipes/mobile-app-from-brief.md) — mobile DESIGN.md → all screens in Claude Design → Expo / React Native → Expo Go / TestFlight in ~90 min
+19. [**High-design web app**](recipes/high-design-web-app.md) — token foundation → component library → 5 core screens → motion layer → responsive + a11y pass; full SaaS architecture playbook
 
 <p align="center"><img src="assets/mascot.svg" width="72" alt="mascot"></p>
 
